@@ -66,11 +66,12 @@ OR_MODELS_BY_PROVIDER = {
         ["google/gemma-4-26b-a4b-it:free"],
     "Auto-added":
         [
-            "google/gemma-4-31b-it:free",
-            "particle-ai/particle-1:free",
-            "recursive/flint-v1.1:free",
-            "stealth/tinsel-alpha",
-            "~recursive/flint-latest:free",
+            "baidu/ernie-5.5-flash-preview:free",
+            "liquid/lfm-3-1.7b:free",
+            "nvidia/nemotron-3.5-lightning:free",
+            "nvidia/nemotron-3.5-super-vl:free",
+            "openrouter/free",
+            "scaledown/toolcall:free",
         ],
 }
 OPENROUTER_FREE_MODELS = [m for ms in OR_MODELS_BY_PROVIDER.values() for m in ms]
@@ -394,6 +395,9 @@ GROUP1_MODELS: list[tuple[str, str]] = [
     ("google/gemma-4-31b-it:free",              "openrouter"),
     ("recursive/flint-v1.1:free",               "openrouter"),
     ("~recursive/flint-latest:free",            "openrouter"),
+    ("baidu/ernie-5.5-flash-preview:free",      "openrouter"),
+    ("nvidia/nemotron-3.5-lightning:free",      "openrouter"),
+    ("openrouter/free",                         "openrouter"),
 ]
 
 GROUP2_MODELS: list[tuple[str, str]] = [
@@ -574,6 +578,9 @@ GROUP2_MODELS: list[tuple[str, str]] = [
     ("scaledown/toolcall:free",                             "openrouter"),
     ("particle-ai/particle-1:free",                         "openrouter"),
     ("stealth/tinsel-alpha",                                "openrouter"),
+    ("liquid/lfm-3-1.7b:free",                              "openrouter"),
+    ("nvidia/nemotron-3.5-super-vl:free",                   "openrouter"),
+    ("scaledown/toolcall:free",                             "openrouter"),
 ]
 
 
